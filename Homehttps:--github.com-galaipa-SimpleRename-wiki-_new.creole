@@ -6,10 +6,10 @@
 
 === Features: ===
 *Simple item rename and relore
-*Support color codes with permission node. See all colors 
-*Multiple languages support (en, es, eu, nl, fr custom) 
+*Support color codes with permission node (Using &)
+*Multiple [[https://github.com/galaipa/SimpleRename/wiki/Languages|https://github.com/galaipa/SimpleRename/wiki/Languages]] support (en, es, eu, nl, fr custom) 
 *Economy support (Vault requiered)
-*Special characters support. See them here
+*Special characters support. See them [[https://github.com/galaipa/SimpleRename/wiki/Special-Characters|]]
 *Copy and Paste Names and Lores 
 *Clear the name and Lore 
 *Duplicate items

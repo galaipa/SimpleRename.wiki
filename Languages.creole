@@ -1,0 +1,11 @@
+You can select your language in the  **config.yml** file
+
+**Avaliable languages: **
+
+1.  **English** [en]
+
+2. {{http://icons.iconarchive.com/icons/osiris/world-flags/16/Es-states-euskadi-icon.png|eu}} **Euskara** [eu]
+
+3. {{http://www.hrp.nl/img/Netherlands-Flag-icon.png|nl}} **Nederlands‏** [nl]
+
+4. {{http://www.globalsourcingsa.com/spanish/images/spanish-flag.gif|es}} **Castellano** [es]

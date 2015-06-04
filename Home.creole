@@ -1,20 +1,23 @@
 {{http://dev.bukkit.org/media/images/72/457/logo3.png|Logo}}
 
 == Simple Rename ==
-===== A very simple but useful plugin. With this plugin you can rename items and add them a lore  =====
+===== A very simple but useful plugin =====
 
 
 === Features: ===
 *Simple item rename and relore
 *Support color codes with permission node. See all colors 
-*Support for more Languages (en, es, eu, nl, fr custom) 
-*Economy support (Vault requiered to use this feature [v.1.4.1])
+*Multiple languages support (en, es, eu, nl, fr custom) 
+*Economy support (Vault requiered)
 *Special characters support. See them here
 *Copy and Paste Names and Lores 
-*Remove the name and Lore 
-*Duplicate a item 
+*Clear the name and Lore 
+*Duplicate items
 *Blacklist
-*Book editor (setAuthor, setTitle and unSign) **(New!)**
+*Book editor (setAuthor, setTitle and unSign)
+
+=== Commands and permissions: ===
+Click here to see them
 
 
 

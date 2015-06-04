@@ -1,5 +1,6 @@
-config.yml
+== Files ==
 
+You can Use color codes in the messages 
 
 === config.yml ===
 <<code yml>>
@@ -19,4 +20,106 @@ Nprice: 10 #The price for Renaming
 Lprice: 10 #The price for reloring
 Blacklist: #Denyed words
 - blacklistedwords
+<</code>>
+
+=== custom.yml ===
+<<code yml>>
+#This is the file you need to edit, if you want to have your own language
+#LANGUAGE FILE SIMPLE RENAME (CUSTOM)
+3: Use /command + name 
+4: You need to have an item in your hand
+5: Item renamed / relored successfully!
+6: You don't have permission to do that!
+7: You don`t have permission to use color codes!
+8: You don't have enough money!
+9: Price
+10: Item duplicated successfully!
+11: Item name and lore copyed. Now use "/sr paste" to paste it
+12: Item name and lore pasted successfully!
+13: Item cleared!
+14: Blacklisted word
+<</code>>
+
+=== en.yml ===
+<<code yml>>
+#LANGUAGE FILE SIMPLE RENAME (ENGLISH)
+3: Use /command + name 
+4: You need to have an item in your hand
+5: Item renamed / relored successfully!
+6: You don't have permission to do that!
+7: You don`t have permission to use color codes!
+8: You don't have enough money!
+9: Price
+10: Item duplicated successfully!
+11: Item name and lore copyed. Now use "/sr paste" to paste it
+12: Item name and lore pasted successfully!
+13: Item cleared!
+14: Blacklisted word
+<</code>>
+
+=== es.yml ===
+<<code yml>>
+#LANGUAGE FILE SIMPLE RENAME (ESPAÃ‘OL)
+3: Usa /rename + nombre que le quieras poner al item
+4: Debes tener un item en la mano para poder renombralo
+5: Item renombrado con exito!
+6: No tienes el permiso para renombrar items
+7: No tienes permisos para renombrar con codigos de colores!
+8: No tienes suficiente dinero!
+9: Coste
+10: Has duplicado el item
+11: Has copiado el nombre / lore. Ahora usa "/sr paste" para pegar
+12: El nombre y lore han sido pegados !
+13: El item ha sido limpiado correctamente
+14: Palabra prohibida
+<</code>>
+
+=== eu.yml ===
+<<code yml>>
+#LANGUAGE FILE SIMPLE RENAME (EUSKARA)
+3: Erabili /komandoa + izena
+4: Eskua ezin duzu hutsik izan
+5: SimpleRename prozesua burutu da
+6: Ez daukazu hori egiteko baimenik
+7: Ez daukazu koloreak erabiltzeko baimenik
+8: Ez daukazu nahikoa diru
+9: Prezioa
+10: Item bikoizketa burutu da
+11: Item-aren izena eta deskribapena kopiatu duzu. Orain erabili "/sr paste" itsasteko
+12: Item-arem izena eta deskribapena itsasi dituzu!
+13: Item-a garbitu duzu
+14: Debekatutako hitza
+<</code>>
+
+=== nl.yml ===
+<<code yml>>
+#LANGUAGE FILE SIMPLE RENAME (DUTCH)
+3: Gebruik /commando + naam
+4: Je moet een Item in je hand hebben
+5: Item succesvol vernoemt / verlored!
+6: Je hebt geen rechten om dat te doen!
+7: Je hebt geen rechten om kleuren codes te gebruiken!
+8: Je hebt niet genoeg geld!
+9: Prijs
+10: Item succesvol verdubbelt!
+11: Item naam en lore gekopieerd. Gebruik "/sr paste' om het te plakken
+12: Item naam en lore succesvol geplakt!
+13: Item leeggemaakt!
+14: Verboden woord‏
+<</code>>
+=== fr.yml ===
+<<code.yml>>
+#LANGUAGE? FILE SIMPLE RENAME (FRENCH)
+3: Utilise /command + name
+4: Tu à besoin d'avoir un objet en main
+5: Objet renommer / relored à été fais avec succés!
+6: Tu n'a pas la permission de faire ça !
+7: Tu n'a pas la permission d'utiliser les codes couleurs!
+8: Tu n'a pas assez de money !
+9: Price
+10: Objet dupliqué avec succés !
+11: Item name and lore copyed. Maintenant utilise "/sr paste" pour le coller
+12: Nom de l'objet copié avec succés
+13: Objet néttoyer !
+14: Blacklisted word
 <</code>>

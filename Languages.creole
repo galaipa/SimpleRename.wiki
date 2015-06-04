@@ -1,11 +1,19 @@
-You can select your language in the  **config.yml** file
+Simple Rename is avaliable in multiple languages. You can select yours in the  **config.yml** file
 
 **Avaliable languages: **
 
-1.  **English** [en]
+
+1. {{http://www.doosanequipment.eu/assets/content/images/flags/flag_gb.gif|en}} **English** [en]
+
 
 2. {{http://icons.iconarchive.com/icons/osiris/world-flags/16/Es-states-euskadi-icon.png|eu}} **Euskara** [eu]
 
 3. {{http://www.hrp.nl/img/Netherlands-Flag-icon.png|nl}} **Nederlands‏** [nl]
 
 4. {{http://www.globalsourcingsa.com/spanish/images/spanish-flag.gif|es}} **Castellano** [es]
+
+5. {{http://png-2.findicons.com/files/icons/280/flag_2/16/france_flag.png|france flag}} **Français** [fr] (By Tristan31150)
+
+6. **Custom** [custom]
+
+If you want to translate this plugin post a comment!

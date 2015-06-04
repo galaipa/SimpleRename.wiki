@@ -7,7 +7,7 @@
 === Features: ===
 *Simple item rename and relore
 *Support color codes with permission node (Using &)
-*Multiple [[https://github.com/galaipa/SimpleRename/wiki/Languages|https://github.com/galaipa/SimpleRename/wiki/Languages]] support (en, es, eu, nl, fr custom) 
+*Multiple [[languages|https://github.com/galaipa/SimpleRename/wiki/Languages|https://github.com/galaipa/SimpleRename/wiki/Languages]] support (en, es, eu, nl, fr custom) 
 *Economy support (Vault requiered)
 *Special characters support. See them [[here|https://github.com/galaipa/SimpleRename/wiki/Special-Characters]]
 *Copy and Paste Names and Lores 

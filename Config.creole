@@ -1,0 +1,22 @@
+config.yml
+
+
+=== config.yml ===
+<<code yml>>
+# CONFIG FILE SIMPLE-RENAME
+#
+#Default, it's en
+#Language (en , es, eu, nl, custom)
+Language: en
+#METRICS: Enable or Disable Metrics
+Metrics: true
+#UPDATER: Enable or Disable the update notifier
+Updater: true
+#Economy support (If you set it to "true" yo need to have Vault installed)
+Economy: false
+#Price to rename items (Need economy enabled)
+Nprice: 10 #The price for Renaming
+Lprice: 10 #The price for reloring
+Blacklist: #Denyed words
+- blacklistedwords
+<</code>>

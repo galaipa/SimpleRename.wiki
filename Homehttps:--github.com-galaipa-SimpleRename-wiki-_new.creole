@@ -9,7 +9,7 @@
 *Support color codes with permission node (Using &)
 *Multiple [[https://github.com/galaipa/SimpleRename/wiki/Languages|https://github.com/galaipa/SimpleRename/wiki/Languages]] support (en, es, eu, nl, fr custom) 
 *Economy support (Vault requiered)
-*Special characters support. See them [[https://github.com/galaipa/SimpleRename/wiki/Special-Characters|here]]
+*Special characters support. See them [[here|https://github.com/galaipa/SimpleRename/wiki/Special-Characters]]
 *Copy and Paste Names and Lores 
 *Clear the name and Lore 
 *Duplicate items

@@ -2,7 +2,7 @@
 
 == Simple Rename ==
 ===== A very simple but useful plugin =====
-[[https://github.com/galaipa/SimpleRename/wiki|http://i.imgur.com/qeoz7cq.png]]
+[[http://i.imgur.com/qeoz7cq.png | https://github.com/galaipa/SimpleRename/wiki]]
 
 
 === Features: ===

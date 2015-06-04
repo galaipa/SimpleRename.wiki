@@ -24,18 +24,6 @@
 === Special characters : ===
 [[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/special-characters/|{{http://dev.bukkit.org/media/images/73/16/SC3.png|See the Special Characters}}]]
 
-=== New features suggestions: ===
-* Animal naming (Phatfinger5)
-* Anvil color use perm (CloudeLecaw)
-*Do you have any ideas? Send it in a comment.
 
-=== Links ===
-This are services that we work on, and you can follow us on there!
-
-[[https://www.pushbullet.com/channel?tag=simplerename|{{http://i.imgur.com/rseVRLI.jpg|Subscribe to our PushBullet Channel!}}]] [[https://trello.com/b/U09ckv39/default|{{http://i.imgur.com/UzfEhFT.png|Follow our progess on Trello!}}]]
-
-And, a random sheep:
-
-{{http://cybereuskadi.com/wp-content/cybereuskadi_thumbs/thumbnail_ardi_latxa.jpg|Ardia|left}} 
 
 

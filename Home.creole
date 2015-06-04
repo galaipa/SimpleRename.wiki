@@ -3,6 +3,8 @@
 == Simple Rename ==
 ===== A very simple but useful plugin =====
 
+[[Home|http://i.imgur.com/qeoz7cq.png]]
+
 
 === Features: ===
 *Simple item rename and relore

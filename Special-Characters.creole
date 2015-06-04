@@ -1,4 +1,5 @@
 {{http://dev.bukkit.org/media/images/73/17/SC2.png|the Special Characters}}
+
 You can add special characters to your names / lores by using this codes
 |=|=Code|=Character|
 |1|[<3]|❤ |

@@ -2,7 +2,7 @@
 
 == Simple Rename ==
 ===== A very simple but useful plugin =====
-[[https://github.com/galaipa/SimpleRename/wiki|[[http://i.imgur.com/qeoz7cq.png | https://github.com/galaipa/SimpleRename/wiki]]]]
+[[COMMANDS AND PERMISSIONS|https://github.com/galaipa/SimpleRename/wiki/Commands-and-Permissions]]
 
 
 === Features: ===
@@ -17,8 +17,6 @@
 *Blacklist
 *Book editor (setAuthor, setTitle and unSign)
 
-=== Commands and permissions: ===
-Click here to see them
 
 
 

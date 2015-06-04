@@ -1,0 +1,50 @@
+{{http://dev.bukkit.org/media/images/72/457/logo3.png|Logo}}
+== Simple Rename ==
+===== A very simple but useful plugin. With this plugin you can rename items and add them a lore  =====
+
+[[http://dev.bukkit.org/bukkit-plugins/simple-rename/|{{http://i.imgur.com/qeoz7cq.png|Home}}]]
+[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/files/|{{http://i.imgur.com/oHDegKs.png|Files}}]]
+[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/languages/|{{http://i.imgur.com/xiMIBd3.png|Languages}}]]
+[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/economy/|{{http://i.imgur.com/UmnpkjX.png|Economy}}]]
+[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/metrics/|{{http://i.imgur.com/AJ8qr4X.png|Metrics}}]]
+
+[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/special-characters/|{{http://i.imgur.com/m2Cj1FP.png|Special Character}}]]
+[[https://github.com/galaipa/simplerename|{{http://i.imgur.com/e3gODdb.png|Github}}]]
+[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/tutorial/|{{http://i.imgur.com/vTQyXyv.png|YouTube}}]]
+
+
+=== Features: ===
+*Simple item rename and relore
+*Support color codes with permission node. See all colors [[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/color-codes/|here]]
+*Support for more Languages (en, es, eu, nl, fr custom) 
+*Economy support (Vault requiered to use this feature [v.1.4.1])
+*Special characters support. See them [[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/special-characters/|here]]
+*Copy and Paste Names and Lores 
+*Remove the name and Lore 
+*Duplicate a item 
+*Blacklist
+*Book editor (setAuthor, setTitle and unSign) **(New!)**
+
+
+=== Permissions / Commands: ===
+{{http://dev.bukkit.org/media/images/83/746/Izengabea.png|commands}}
+
+
+=== Special characters : ===
+[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/special-characters/|{{http://dev.bukkit.org/media/images/73/16/SC3.png|See the Special Characters}}]]
+
+=== New features suggestions: ===
+* Animal naming (Phatfinger5)
+* Anvil color use perm (CloudeLecaw)
+*Do you have any ideas? Send it in a comment.
+
+=== Links ===
+This are services that we work on, and you can follow us on there!
+
+[[https://www.pushbullet.com/channel?tag=simplerename|{{http://i.imgur.com/rseVRLI.jpg|Subscribe to our PushBullet Channel!}}]] [[https://trello.com/b/U09ckv39/default|{{http://i.imgur.com/UzfEhFT.png|Follow our progess on Trello!}}]]
+
+And, a random sheep:
+
+{{http://cybereuskadi.com/wp-content/cybereuskadi_thumbs/thumbnail_ardi_latxa.jpg|Ardia|left}} 
+
+

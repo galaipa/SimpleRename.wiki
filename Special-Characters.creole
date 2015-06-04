@@ -1,4 +1,5 @@
 {{http://dev.bukkit.org/media/images/73/17/SC2.png|the Special Characters}}
+You can add special characters to your names / lores by using this codes
 |=|=Code|=Character|
 |1|[<3]|❤ |
 |2|[ARROW]|➜ |
@@ -9,3 +10,9 @@
 |7|[XD]|☻  |
 |8|[ROUND_STAR]|✪   |
 |9|[MAIL]|✉  |
+|10|[ARROW2] |➤  |
+|11|[DANGER] |⚠  |
+|12|[SUIT] |♦  |
+|13|[+] |✦  |
+|14|[CIRCLE]  |●  |
+|15|[SUN] |✹  |

@@ -1,16 +1,7 @@
 {{http://dev.bukkit.org/media/images/72/457/logo3.png|Logo}}
+
 == Simple Rename ==
 ===== A very simple but useful plugin. With this plugin you can rename items and add them a lore  =====
-
-[[http://dev.bukkit.org/bukkit-plugins/simple-rename/|{{http://i.imgur.com/qeoz7cq.png|Home}}]]
-[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/files/|{{http://i.imgur.com/oHDegKs.png|Files}}]]
-[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/languages/|{{http://i.imgur.com/xiMIBd3.png|Languages}}]]
-[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/economy/|{{http://i.imgur.com/UmnpkjX.png|Economy}}]]
-[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/metrics/|{{http://i.imgur.com/AJ8qr4X.png|Metrics}}]]
-
-[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/special-characters/|{{http://i.imgur.com/m2Cj1FP.png|Special Character}}]]
-[[https://github.com/galaipa/simplerename|{{http://i.imgur.com/e3gODdb.png|Github}}]]
-[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/tutorial/|{{http://i.imgur.com/vTQyXyv.png|YouTube}}]]
 
 
 === Features: ===

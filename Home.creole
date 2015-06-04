@@ -6,23 +6,16 @@
 
 === Features: ===
 *Simple item rename and relore
-*Support color codes with permission node. See all colors [[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/color-codes/|here]]
+*Support color codes with permission node. See all colors 
 *Support for more Languages (en, es, eu, nl, fr custom) 
 *Economy support (Vault requiered to use this feature [v.1.4.1])
-*Special characters support. See them [[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/special-characters/|here]]
+*Special characters support. See them here
 *Copy and Paste Names and Lores 
 *Remove the name and Lore 
 *Duplicate a item 
 *Blacklist
 *Book editor (setAuthor, setTitle and unSign) **(New!)**
 
-
-=== Permissions / Commands: ===
-{{http://dev.bukkit.org/media/images/83/746/Izengabea.png|commands}}
-
-
-=== Special characters : ===
-[[http://dev.bukkit.org/bukkit-plugins/simple-rename/pages/special-characters/|{{http://dev.bukkit.org/media/images/73/16/SC3.png|See the Special Characters}}]]
 
 
 

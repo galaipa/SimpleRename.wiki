@@ -3,11 +3,8 @@
 == Simple Rename ==
 ===== A very simple but useful plugin =====
 [[COMMANDS AND PERMISSIONS|https://github.com/galaipa/SimpleRename/wiki/Commands-and-Permissions]]
-
 [[SPECIAL CHARACTERS|https://github.com/galaipa/SimpleRename/wiki/Special-Characters]]
-
 [[CONFIG|https://github.com/galaipa/SimpleRename/wiki/Config]]
-
 [[LANGUAGES|https://github.com/galaipa/SimpleRename/wiki/Languages]]
 
 

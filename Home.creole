@@ -23,7 +23,9 @@
 *Duplicate items
 *Blacklist
 *Book editor (setAuthor, setTitle and unSign)
-
+*Rename mobs by right clicking
+*Perm to use color codes in real anvils
+*Get Skulls
 
 
 

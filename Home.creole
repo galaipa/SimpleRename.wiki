@@ -2,14 +2,13 @@
 
 == Simple Rename ==
 ===== A very simple but useful plugin =====
-[[COMMANDS AND PERMISSIONS|https://github.com/galaipa/SimpleRename/wiki/Commands-and-Permissions]]
+[[Commands and Permissions|https://github.com/galaipa/SimpleRename/wiki/Commands-and-Permissions]]
 
-[[SPECIAL CHARACTERS|https://github.com/galaipa/SimpleRename/wiki/Special-Characters]]
+[[Special Characters|https://github.com/galaipa/SimpleRename/wiki/Special-Characters]]
 
-[[CONFIG|https://github.com/galaipa/SimpleRename/wiki/Config]]
+[[Configuration|https://github.com/galaipa/SimpleRename/wiki/Config]]
 
-[[LANGUAGES|https://github.com/galaipa/SimpleRename/wiki/Languages]]
-
+[[Languages|https://github.com/galaipa/SimpleRename/wiki/Languages]]
 
 
 === Features: ===

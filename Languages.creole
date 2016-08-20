@@ -14,6 +14,8 @@ Simple Rename is avaliable in multiple languages. You can select yours in the  *
 
 5. {{http://png-2.findicons.com/files/icons/280/flag_2/16/france_flag.png|france flag}} **Français** [fr] (By Tristan31150)
 
-6. **Custom** [custom]
+6. {{https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/20px-Flag_of_Germany.svg.png|de flag}} **Deutsch* [de] 
+
+7. **Custom** [custom]
 
 If you want to translate this plugin post a comment!

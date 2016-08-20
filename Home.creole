@@ -25,6 +25,7 @@
 *Rename mobs by right clicking
 *Perm to use color codes in real anvils
 *Get Skulls
+*Set a character limit
 
 
 

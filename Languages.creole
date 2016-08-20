@@ -10,7 +10,7 @@ Simple Rename is avaliable in multiple languages. You can select yours in the  *
 
 3. {{http://www.hrp.nl/img/Netherlands-Flag-icon.png|nl}} **Nederlands‏** [nl]
 
-4. {{http://www.globalsourcingsa.com/spanish/images/spanish-flag.gif|es}} **Castellano** [es]
+4. {{http://www.playamontroig.com/app/views/home/img/ico-spain.gif|es}} **Castellano** [es]
 
 5. {{http://png-2.findicons.com/files/icons/280/flag_2/16/france_flag.png|france flag}} **Français** [fr] (By Tristan31150)
 

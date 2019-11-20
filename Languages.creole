@@ -6,9 +6,9 @@ Simple Rename is available in multiple languages. You can select it in the **con
 |Euskara|Basque|eu||
 |English|English|en||
 |Castellano|Spanish|es||
-|Nederlands‏|Dutch|nl|SirFulgeruL|
+|Nederlands‏|Dutch|nl||
 |Français|French|fr|Tristan31150, Achent007|
-|Deutsch|German|de|SirFulgeruL|
+|Deutsch|German|de||
 |Magyar nyelv|Hungarian|hu|montlikadani|
 |Português|Portuguese|pl|Perler420|
 |Português do Brasil|Portuguese from Brazil|pl_br|Perler420|

@@ -6,8 +6,6 @@
 
 [[Special Characters|https://github.com/galaipa/SimpleRename/wiki/Special-Characters]]
 
-[[Configuration|https://github.com/galaipa/SimpleRename/wiki/Config]]
-
 [[Languages|https://github.com/galaipa/SimpleRename/wiki/Languages]]
 
 

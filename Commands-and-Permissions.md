@@ -1,1 +1,1 @@
-![](https://i.imgur.com/vgLDDJy.png)
+![](https://proxy.spigotmc.org/e0a28c70826214b4507f83b6b1a608d50199874a?url=https%3A%2F%2Fi.imgur.com%2FPBkiuHb.png)

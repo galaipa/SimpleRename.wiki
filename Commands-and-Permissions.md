@@ -37,7 +37,7 @@
     <td>sr.removeLore</td>
   </tr>
   <tr>
-    <td>Hide enchantments, attributes...</td>
+    <td>/sr hideflags</td>
     <td>Hide enchantments, attributes...</td>
     <td>sr.hide</td>
   </tr>

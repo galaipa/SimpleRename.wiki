@@ -1,3 +1,5 @@
+# Permissions and commands
+
 <table>
   <tr>
     <th colspan="5">Simple Rename commands<br></th>
@@ -130,4 +132,22 @@
   </tr>
 </table>
 
-Click [here](https://camo.githubusercontent.com/98668140c23539f78f2a8e4e61ec2d53cfe98a3b/68747470733a2f2f70726f78792e737069676f746d632e6f72672f653061323863373038323632313462343530376638336236623161363038643530313939383734613f75726c3d6874747073253341253246253246692e696d6775722e636f6d25324650426b697548622e706e67) to see the image version of the table.
+<table>
+  <tr>
+    <th colspan="2">Special permissions<br></th>
+  </tr>
+  <tr>
+    <td>sr.color</td>
+    <td>Permission to use color codes</td>
+  </tr>
+  <tr>
+    <td>sr.blacklist</td>
+    <td>Permission to ignore item/naming blacklist<br></td>
+  </tr>
+  <tr>
+    <td>sr.[PERM].[MATERIAL]</td>
+    <td><br>Permission specific to item material. <br><br>For example: sr.name.DIRT<br></td>
+  </tr>
+</table>
+
+If you prefer the image version of the tables click [here](https://camo.githubusercontent.com/98668140c23539f78f2a8e4e61ec2d53cfe98a3b/68747470733a2f2f70726f78792e737069676f746d632e6f72672f653061323863373038323632313462343530376638336236623161363038643530313939383734613f75726c3d6874747073253341253246253246692e696d6775722e636f6d25324650426b697548622e706e67).

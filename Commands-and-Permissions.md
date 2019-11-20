@@ -1,5 +1,3 @@
-# Permissions and commands
-
 <table>
   <tr>
     <th colspan="5">Simple Rename commands<br></th>

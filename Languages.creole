@@ -6,12 +6,12 @@ Simple Rename is available in multiple languages. You can select it in the **con
 |Euskara|Basque|eu||
 |English|English|en||
 |Castellano|Spanish|es||
-|Nederlands‏|Dutch|nl||
-|Français|French|fr|Tristan31150, [[https://github.com/Achent007|Achent007]]|
-|Deutsch|German|de||
-|Magyar nyelv|Hungarian|hu|[[https://github.com/montlikadani|montlikadani]]|
-|Português|Portuguese|pl|[[https://www.spigotmc.org/members/perler420.538487/|Perler420]]|
-|Português do Brasil|Portuguese from Brazil|pl_br|[[https://www.spigotmc.org/members/perler420.538487/|Perler420]]|
+|Nederlands‏|Dutch|nl|SirFulgeruL|
+|Français|French|fr|Tristan31150, Achent007|
+|Deutsch|German|de|SirFulgeruL|
+|Magyar nyelv|Hungarian|hu|montlikadani|
+|Português|Portuguese|pl|Perler420|
+|Português do Brasil|Portuguese from Brazil|pl_br|Perler420|
 |Custom|Custom|custom||
 
 

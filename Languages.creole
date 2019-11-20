@@ -1,21 +1,25 @@
-Simple Rename is avaliable in multiple languages. You can select yours in the  **config.yml** file
+Simple Rename is available in multiple languages. You can select it in the **config.yml** file.
 
-**Avaliable languages: **
+**Available languages: **
 
+1. **Euskara** [eu]
 
-1. {{http://www.doosanequipment.eu/assets/content/images/flags/flag_gb.gif|en}} **English** [en]
+2.  **English** [en]
 
+3.  **Nederlands‏** [nl]
 
-2. {{http://icons.iconarchive.com/icons/osiris/world-flags/16/Es-states-euskadi-icon.png|eu}} **Euskara** [eu]
+4.  **Castellano** [es]
 
-3. {{http://www.hrp.nl/img/Netherlands-Flag-icon.png|nl}} **Nederlands‏** [nl]
+5.  **Français** [fr] (By Tristan31150)
 
-4. {{http://www.playamontroig.com/app/views/home/img/ico-spain.gif|es}} **Castellano** [es]
+6. **Deutsch** [de] 
 
-5. {{http://png-2.findicons.com/files/icons/280/flag_2/16/france_flag.png|france flag}} **Français** [fr] (By Tristan31150)
+7. **Magyar nyelv** [hu] 
 
-6. {{https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/20px-Flag_of_Germany.svg.png|flag}} **Deutsch** [de] 
+8. **Português** [pt] 
 
-7. **Custom** [custom]
+9. **Português do Brasil** [pt_br] 
 
-If you want to translate this plugin post a comment!
+10. **Custom** [custom]
+
+Let me know if you would like to translate the plugin into your language. I would really appreciate it!

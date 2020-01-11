@@ -143,6 +143,10 @@
     <td>Permission to ignore item/naming blacklist<br></td>
   </tr>
   <tr>
+    <td>sr.blacklist.[MATERIAL]</td>
+    <td><br>Ignore blacklist for a specific material. <br><br>For example: sr.blacklist.DIRT<br></td>
+  </tr>
+  <tr>
     <td>sr.[PERM].[MATERIAL]</td>
     <td><br>Permission specific to item material. <br><br>For example: sr.name.DIRT<br></td>
   </tr>

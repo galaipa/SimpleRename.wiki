@@ -10,7 +10,7 @@ BlackListID:
 ```
 Users with the `sr.blacklist` permission won't be affected by the blacklist. 
 
-You can also use Material specific permissions (`sr.<PERM>.<MATERIAL>` ). For example, users with the `sr.name.cake` permission will be able to edit cakes even if the item is blacklisted.
+You can also use Material specific permissions (`sr.blacklist.<MATERIAL>` ). For example, users with the `sr.blacklist.cake` permission will be able to edit cakes even if the item is blacklisted.
 ## Word blacklist
 The plugin has also a blacklist of the words that should not be allowed in names/lores. Like with the item blacklist, users with `sr.blacklist` permission will be excluded of this check.
 

@@ -139,6 +139,14 @@
     <td>Permission to use color codes</td>
   </tr>
   <tr>
+    <td>sr.format</td>
+    <td>Permission to use formatting codes</td>
+  </tr>
+  <tr>
+    <td>sr.magic</td>
+    <td>Permission to use magic codes</td>
+  </tr>
+  <tr>
     <td>sr.blacklist</td>
     <td>Permission to ignore item/naming blacklist<br></td>
   </tr>
@@ -149,6 +157,10 @@
   <tr>
     <td>sr.[PERM].[MATERIAL]</td>
     <td><br>Permission specific to item material. <br><br>For example: sr.name.DIRT<br></td>
+  </tr>
+  <tr>
+    <td>sr.anvil</td>
+    <td>Permission to use the Anvil features provided by SimpleRename</td>
   </tr>
 </table>
 

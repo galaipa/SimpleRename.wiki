@@ -12,7 +12,7 @@
     <td rowspan="2">Rename an item<br></td>
     <td rowspan="2">sr.name</td>
     <td rowspan="7">sr.user</td>
-    <td rowspan="15">sr.use</td>
+    <td rowspan="16">sr.use</td>
   </tr>
   <tr>
     <td>/setname [name]<br></td>
@@ -38,6 +38,11 @@
     <td>/sr hideflags</td>
     <td>Hide enchantments, attributes...</td>
     <td>sr.hide</td>
+  </tr>
+  <tr>
+    <td>/sr showflags</td>
+    <td>Opposite behaviour as to /sr showflags</td>
+    <td>sr.show</td>
   </tr>
   <tr>
     <td>/sr book setAuthor [author]</td>
